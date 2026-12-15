@@ -355,3 +355,12 @@ There's no shortcut around this — test whichever preset you plan to use for to
 - No persistent history across separate invocations; `/clear` only resets the current session.
 - Single conversation — no session management, no branching.
 - Chat uses the OpenAI-compatible `/v1/chat/completions` (streaming). `pi-code -l` and the `router` tool source rely on llama.cpp-router specifics (`/v1/models` fields, `/tools`); with `--sources mcp,local` tools need no router at all.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
+- [pi-wake-word](https://github.com/tarelerulz/pi-wake-word): train a tiny wake-word model on your own voice on a Raspberry Pi
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
+- [heart-tts](https://github.com/tarelerulz/heart-tts): fast offline Read Aloud text-to-speech for the Raspberry Pi
